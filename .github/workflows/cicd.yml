@@ -35,7 +35,7 @@ jobs:
       - name: Read that file
         run: cat file.txt
       - name: Add new line
-        run: echo I'm Samira >> file.txt
+        run: echo I am Samira >> file.txt
       - name: Read the line again
         run: cat file.txt
      
