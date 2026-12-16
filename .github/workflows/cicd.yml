@@ -28,5 +28,14 @@ jobs:
       # Runs a single command using the runners shell
       - name: Run a one-line script
         run: echo Hello, world!
-
+      - name: Create a file
+        run: touch file.txt
+      - name: Write to a file
+        run: echo Hello > file.txt
+      - name: Read that file
+        run: cat file.txt
+      - name: Add new line
+        run: echo I'm Samira >> file.txt
+      - name: Read the line again
+        run: cat file.txt
      
